@@ -44,5 +44,11 @@ class DatabaseSeeder extends Seeder
         ] as [$day, $meal, $dish, $notes]) {
             $other->mealPlans()->create(compact('day', 'meal', 'dish', 'notes'));
         }
+
+        // An account with no data at all, to check empty states.
+        User::factory()->create([
+            'name' => 'Empty User',
+            'email' => 'empty@example.com',
+        ]);
     }
 }

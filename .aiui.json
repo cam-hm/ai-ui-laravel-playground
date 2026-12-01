@@ -60,7 +60,13 @@
         "others": [
             {
                 "email": "other@example.com",
-                "password": "password"
+                "password": "password",
+                "note": "has its own data, to check that users only see their own"
+            },
+            {
+                "email": "empty@example.com",
+                "password": "password",
+                "note": "has no data, to check empty states"
             }
         ]
     },

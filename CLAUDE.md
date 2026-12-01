@@ -11,7 +11,8 @@ with Fortify authentication and SQLite. Built from the Laravel React starter kit
 - Data: migration + Eloquent model + factory for every new table. When a new page would be empty for the
   seeded account, add demo data for it in `database/seeders/DatabaseSeeder.php`. The seeded accounts
   `test@example.com` / `password` and `other@example.com` / `password` must keep working; give each its own data
-  so per-user rules can be checked.
+  so per-user rules can be checked. `empty@example.com` / `password` must stay without any data, so every
+  empty state can be seen.
 - Pages: Inertia pages in `resources/js/pages`. Signed-in pages get the app layout automatically and set
   `Page.layout = { breadcrumbs: [...] }` (see `pages/dashboard.tsx`). Add main navigation entries to
   `mainNavItems` in `resources/js/components/app-sidebar.tsx`.
