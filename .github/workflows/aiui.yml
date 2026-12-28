@@ -78,14 +78,14 @@ jobs:
         run: gh api -X POST "repos/$REPO/issues/comments/$COMMENT_ID/reactions" -f content=eyes >/dev/null
 
       - name: Check out the harness
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.HARNESS_REPO }}
           ref: ${{ env.HARNESS_REF }}
           ssh-key: ${{ secrets.AIUI_HARNESS_DEPLOY_KEY }}
           path: harness
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
 
@@ -121,7 +121,7 @@ jobs:
 
       - name: Keep run artifacts
         if: always() && github.event_name == 'issues'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: aiui-issue-${{ github.event.issue.number }}
           path: harness/runs/
